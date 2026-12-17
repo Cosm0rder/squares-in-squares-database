@@ -7,7 +7,7 @@ date-released: 2026-12-17
 license: CC-BY-4.0
 url: "https://github.com/Cosm0rder/squares-in-squares-database"
 repository-code: "https://github.com/Cosm0rder/squares-in-squares-database"
-abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Verified total 22.0679979181, measured by Kaggle at 22.0679979181 (submission ref 59995886); the file is a per-size best merge including goodpjw2008's Hopper Records v201 release and Dots' delta37 research release."
+abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Verified total 22.0679972242, measured by Kaggle at 22.0679972242 (submission ref 59997906); the file is a per-size best merge including goodpjw2008's Hopper Records v201 release, Dots' delta37 research release, and the delta1 (n=807, Hopper v195) + delta9 (9 sizes, Hopper v196) research releases."
 keywords:
   - square packing
   - squares in squares

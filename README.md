@@ -20,26 +20,34 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. delta37) | **22.0679979181** | **Measured by Kaggle** (submission ref 59995886, rank 131) |
+| `submission.csv` in this repository (per-size best merge, incl. delta1 + delta9) | **22.0679972242** | **Measured by Kaggle** (submission ref 59997906, rank 196 of 3,245 in the 2026-12-17 11:20 UTC LB snapshot) |
+| Previous repository file (per-size best merge, incl. delta37) | **22.0679979181** | **Measured by Kaggle** (submission ref 59995886, rank 131) |
 | Previous repository file (per-size best merge, incl. Hopper Records v201) | **22.0681882285** | **Measured by Kaggle** (submission ref 59993400) |
 | Previous repository file (base merged file + 5 improved sizes) | **22.0700051** | Verified locally with the official v20 metric, both paths, 0 of 1,000 sizes rejected |
 | Base merged file (Hopper v2 + epsilon-fixed public mix) | **22.0700995122** | **Measured by Kaggle** (submission ref 59947827) |
 
-The current file descends from the base through four merge rounds, each size
+The current file descends from the base through five merge rounds, each size
 re-measured on both paths before adoption: the 2026-12-16 rounds (38 sizes,
 including Joost de Winter's pinwheel witnesses), the delta127 merge (127 sizes:
 Joost de Winter witnesses, Hopper V190 blocks, and leoprovorov / prvsiyan /
 jazivxt / nevska blocks from Dots' research releases), the Hopper Records
 v201 merge (46 sizes from goodpjw2008's v201 release; largest gains at
-n = 804, 912, 749, 973, 603), and the delta37 merge (11 sizes from Dots'
+n = 804, 912, 749, 973, 603), the delta37 merge (11 sizes from Dots'
 delta37 research release, built on the delta127 file; essentially the whole
-gain of 0.0001903104 comes from Joost de Winter's n = 373 configuration, the
-other 10 adopted blocks — leoprovorov and Joost de Winter — contribute at
-representation level, and 11 delta37 blocks were rejected as worse than the
-v201 file). Both the v201 author's whole-file claim of 22.0681882285 and
-Dots' delta37 claim against its parent (22.0679980280) were reproduced
-exactly by local summation before merging; the chimera merge also beats the
-delta37 file as-is by 1.10e-07 by keeping the better v201 blocks.
+gain of 0.0001903104 comes from Joost de Winter's n = 373 configuration), and
+the delta1 + delta9 merge (10 sizes from goodpjw2008's Hopper union register
+v195 / v196, via Dots' delta1 and delta9 research releases: n = 807 from
+avazaku et al. at 1.44e-07 — that intermediate file alone was scored
+22.0679977745 by Kaggle, ref 59996726 — then n = 761 and 696 from the
+seddiktrk lineage at 2.70e-07 and 2.36e-07, n = 465 and 603 from jazivxt,
+n = 542 and 812 from samanyu1808, n = 923 and 977 from Ross Wade's hopper
+layouts, and n = 978 from fhjzwh). The earlier rounds' whole-file claims
+were reproduced exactly by local summation before merging, and this round's
+merged file is byte-identical to the file Kaggle scored 22.0679972242
+(submission ref 59997906; SHA-256
+8e8de76c7e8c810d01f43de203c50871b023e684da3e58e6ebd3211d99797ff9); its rank
+of 196 in the 2026-12-17 11:20 UTC snapshot reflects the tie cluster that
+formed as the Hopper v196 frontier propagated, not a score regression.
 Per-size gains are listed in `per_size.csv`.
 
 For 343 of the 1,000 sizes, a *reported* record side (Kaggle per-puzzle
