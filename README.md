@@ -20,18 +20,26 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. Hopper Records v201) | **22.0681882285** | **Measured by Kaggle** (submission ref 59993400) |
+| `submission.csv` in this repository (per-size best merge, incl. delta37) | **22.0679979181** | **Measured by Kaggle** (submission ref 59995886, rank 131) |
+| Previous repository file (per-size best merge, incl. Hopper Records v201) | **22.0681882285** | **Measured by Kaggle** (submission ref 59993400) |
 | Previous repository file (base merged file + 5 improved sizes) | **22.0700051** | Verified locally with the official v20 metric, both paths, 0 of 1,000 sizes rejected |
 | Base merged file (Hopper v2 + epsilon-fixed public mix) | **22.0700995122** | **Measured by Kaggle** (submission ref 59947827) |
 
-The current file descends from the base through three merge rounds, each size
+The current file descends from the base through four merge rounds, each size
 re-measured on both paths before adoption: the 2026-12-16 rounds (38 sizes,
 including Joost de Winter's pinwheel witnesses), the delta127 merge (127 sizes:
 Joost de Winter witnesses, Hopper V190 blocks, and leoprovorov / prvsiyan /
-jazivxt / nevska blocks from Dots' research releases), and the Hopper Records
+jazivxt / nevska blocks from Dots' research releases), the Hopper Records
 v201 merge (46 sizes from goodpjw2008's v201 release; largest gains at
-n = 804, 912, 749, 973, 603). The v201 author's whole-file claim of
-22.0681882285 was reproduced exactly by local summation before merging.
+n = 804, 912, 749, 973, 603), and the delta37 merge (11 sizes from Dots'
+delta37 research release, built on the delta127 file; essentially the whole
+gain of 0.0001903104 comes from Joost de Winter's n = 373 configuration, the
+other 10 adopted blocks — leoprovorov and Joost de Winter — contribute at
+representation level, and 11 delta37 blocks were rejected as worse than the
+v201 file). Both the v201 author's whole-file claim of 22.0681882285 and
+Dots' delta37 claim against its parent (22.0679980280) were reproduced
+exactly by local summation before merging; the chimera merge also beats the
+delta37 file as-is by 1.10e-07 by keeping the better v201 blocks.
 Per-size gains are listed in `per_size.csv`.
 
 For 343 of the 1,000 sizes, a *reported* record side (Kaggle per-puzzle
