@@ -3,11 +3,11 @@ message: "If you use this database, please cite it as below."
 title: "Squares in Squares Database: Best-Known Packings for n = 1-1000 (with Coordinates)"
 authors:
   - name: "cosmorin"
-date-released: 2026-12-16
+date-released: 2026-12-17
 license: CC-BY-4.0
 url: "https://github.com/Cosm0rder/squares-in-squares-database"
 repository-code: "https://github.com/Cosm0rder/squares-in-squares-database"
-abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Locally verified total 22.0700051; the base merged file was measured by Kaggle at 22.0700995122 (ref 59947827)."
+abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Verified total 22.0681882285, measured by Kaggle at 22.0681882285 (submission ref 59993400); the file is a per-size best merge including goodpjw2008's Hopper Records v201 release."
 keywords:
   - square packing
   - squares in squares

@@ -20,13 +20,19 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
+| `submission.csv` in this repository (per-size best merge, incl. Hopper Records v201) | **22.0681882285** | **Measured by Kaggle** (submission ref 59993400) |
+| Previous repository file (base merged file + 5 improved sizes) | **22.0700051** | Verified locally with the official v20 metric, both paths, 0 of 1,000 sizes rejected |
 | Base merged file (Hopper v2 + epsilon-fixed public mix) | **22.0700995122** | **Measured by Kaggle** (submission ref 59947827) |
-| `submission.csv` in this repository (base + 5 improved sizes) | **22.0700051** | Verified locally with the official v20 metric, both paths, 0 of 1,000 sizes rejected |
 
-The five sizes that improve on the Kaggle-measured file are n = 497 and 592
-(exact rational witnesses by Joost de Winter, with a (1+1e-9) epsilon expansion
-applied) and n = 761, 843, 973 (notebook output by seddiktrk). Per-size gains
-are listed in `per_size.csv`.
+The current file descends from the base through three merge rounds, each size
+re-measured on both paths before adoption: the 2026-12-16 rounds (38 sizes,
+including Joost de Winter's pinwheel witnesses), the delta127 merge (127 sizes:
+Joost de Winter witnesses, Hopper V190 blocks, and leoprovorov / prvsiyan /
+jazivxt / nevska blocks from Dots' research releases), and the Hopper Records
+v201 merge (46 sizes from goodpjw2008's v201 release; largest gains at
+n = 804, 912, 749, 973, 603). The v201 author's whole-file claim of
+22.0681882285 was reproduced exactly by local summation before merging.
+Per-size gains are listed in `per_size.csv`.
 
 For 343 of the 1,000 sizes, a *reported* record side (Kaggle per-puzzle
 records / frontier tables, coordinates never published) is still better than
@@ -91,7 +97,11 @@ Kaliden Aiarys, Evan Daniel, Sargis Khachatryan (avazaku), Squares Project 929,
 and others — see the `upstream_credit` column of `per_size.csv`. The six
 exact-contact Evan Daniel sizes carry an epsilon precision fix (server-confirmed
 total 22.0721844732, ref 59928613). Improvements in this repository are by
-**Joost de Winter** (n = 497, 592; MIT) and **seddiktrk** (n = 761, 843, 973).
+**Joost de Winter** (n = 497, 592; MIT), **seddiktrk** (n = 761, 843, 973),
+the delta127 contributors (Joost de Winter, leoprovorov, prvsiyan, jazivxt,
+nevska, and Hopper V190), and **goodpjw2008**'s Hopper Records v201 release
+(46 sizes, including blocks originating with katsudonchan and
+alessandrodaldossi).
 Reported values and proven optima draw on the Ellsworth table, Friedman's
 survey (DS7), Göbel, Kearney & Shiu, Stromquist, Bentz, and Nagamochi — full
 bibliography in `sources.csv`.
