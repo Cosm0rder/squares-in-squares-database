@@ -3,11 +3,11 @@ message: "If you use this database, please cite it as below."
 title: "Squares in Squares Database: Best-Known Packings for n = 1-1000 (with Coordinates)"
 authors:
   - name: "cosmorin"
-date-released: 2026-12-17
+date-released: 2026-12-18
 license: CC-BY-4.0
 url: "https://github.com/Cosm0rder/squares-in-squares-database"
 repository-code: "https://github.com/Cosm0rder/squares-in-squares-database"
-abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Verified total 22.0677504710, measured by Kaggle at 22.0677504710 (submission ref 60015930); the file is a per-size best merge including goodpjw2008's Hopper Records v201 release, Dots' delta37 research release, the delta1 (n=807, Hopper v195) + delta9 (9 sizes, Hopper v196) research releases, and the Antigravity (agy) v9 delta release (14 sizes: Joost de Winter n=544/581/902, a local exact L-border construction at n=963, and 10 sizes from the Hopper v202 union register)."
+abstract: "Best-known packings of n unit squares into a square for every n = 1..1000, with full coordinates in Kaggle Squares in Squares submission format. Every size was re-measured with the competition's official v20 metric and accepted on both the decimal-string path and the float64 round-trip path. Verified total 22.0673508864, measured by Kaggle at 22.0673508864 (submission ref 60031986); the file is a per-size best merge including goodpjw2008's Hopper Records v201 release, Dots' delta37 research release, the delta1 (n=807, Hopper v195) + delta9 (9 sizes, Hopper v196) research releases, the Antigravity (agy) v9 delta release (14 sizes), and the Gemini Swarm lane v10 (12 sizes: Joost de Winter n=549/847/907, a local exact L-border construction at n=968, and prvsiyan / avazaku / alessandrodaldossi notebook blocks) + v11 (5 sizes: Hopper v212 n=542/977/978/987 and seddiktrk n=912) delta releases."
 keywords:
   - square packing
   - squares in squares
