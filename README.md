@@ -20,7 +20,8 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v11) | **22.0673508864** | **Measured by Kaggle** (submission ref 60031986, 2026-12-18) |
+| `submission.csv` in this repository (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
+| Previous repository file (per-size best merge, incl. v11) | **22.0673508864** | **Measured by Kaggle** (submission ref 60031986, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v9) | **22.0677504710** | **Measured by Kaggle** (submission ref 60015930, rank 142 of 3,257 in the 2026-12-17 15:07 UTC LB snapshot) |
 | Previous repository file (per-size best merge, incl. delta1 + delta9) | **22.0679972242** | **Measured by Kaggle** (submission ref 59997906, rank 196) |
 | Previous repository file (per-size best merge, incl. delta37) | **22.0679979181** | **Measured by Kaggle** (submission ref 59995886, rank 131) |
@@ -28,7 +29,7 @@ uses (see *Verification* below).
 | Previous repository file (base merged file + 5 improved sizes) | **22.0700051** | Verified locally with the official v20 metric, both paths, 0 of 1,000 sizes rejected |
 | Base merged file (Hopper v2 + epsilon-fixed public mix) | **22.0700995122** | **Measured by Kaggle** (submission ref 59947827) |
 
-The current file descends from the base through eight merge rounds, each size
+The current file descends from the base through ten merge rounds, each size
 re-measured on both paths before adoption: the 2026-12-16 rounds (38 sizes,
 including Joost de Winter's pinwheel witnesses), the delta127 merge (127 sizes:
 Joost de Winter witnesses, Hopper V190 blocks, and leoprovorov / prvsiyan /
@@ -43,16 +44,13 @@ avazaku et al. at 1.44e-07 — that intermediate file alone was scored
 22.0679977745 by Kaggle, ref 59996726 — then n = 761 and 696 from the
 seddiktrk lineage at 2.70e-07 and 2.36e-07, n = 465 and 603 from jazivxt,
 n = 542 and 812 from samanyu1808, n = 923 and 977 from Ross Wade's hopper
-layouts, and n = 978 from fhjzwh). The v9 merge adds 14 sizes from the Antigravity (agy) v9 delta release: n = 915 from the Hopper v202 union register at 1.34e-04, n = 581 and n = 902 from Joost de Winter at 9.41e-05 and 7.09e-06, n = 963 - an exact L-border construction derived locally from the n = 902 layout - at 6.86e-06, n = 544 from Joost de Winter at 4.36e-06, n = 866 and n = 749 from Hopper v202, and seven further Hopper v202 sizes at 2.0e-10 or below each; an intermediate file carrying only the n = 902 / n = 915 changes was scored 22.0678560683 by Kaggle (ref 60009874). The v10 merge (12 sizes, via the Gemini Swarm lane) adds n = 847 from Joost de Winter at 1.47e-04, n = 907 from Joost de Winter at 1.22e-04, n = 968 - an exact L-border construction derived from the n = 907 layout - at 1.18e-04, n = 549 from Joost de Winter at 2.33e-06, and eight sizes from public Kaggle notebooks (prvsiyan n = 542, 602, 915, 930, 977, 978; avazaku n = 596; alessandrodaldossi n = 755) at 5.1e-10 or below each; that file was scored 22.0673609355 by Kaggle (ref 60030868). The v11 merge (5 sizes, via the Gemini Swarm lane) adds n = 987 from the Hopper v212 union register at 9.32e-06, n = 912 from seddiktrk's Best Packings notebook at 7.34e-07, and n = 542, 977, 978 from Hopper v212 at 1.2e-10 or below each. The earlier rounds' whole-file claims
+layouts, and n = 978 from fhjzwh). The v9 merge adds 14 sizes from the Antigravity (agy) v9 delta release: n = 915 from the Hopper v202 union register at 1.34e-04, n = 581 and n = 902 from Joost de Winter at 9.41e-05 and 7.09e-06, n = 963 - an exact L-border construction derived locally from the n = 902 layout - at 6.86e-06, n = 544 from Joost de Winter at 4.36e-06, n = 866 and n = 749 from Hopper v202, and seven further Hopper v202 sizes at 2.0e-10 or below each; an intermediate file carrying only the n = 902 / n = 915 changes was scored 22.0678560683 by Kaggle (ref 60009874). The v10 merge (12 sizes, via the Gemini Swarm lane) adds n = 847 from Joost de Winter at 1.47e-04, n = 907 from Joost de Winter at 1.22e-04, n = 968 - an exact L-border construction derived from the n = 907 layout - at 1.18e-04, n = 549 from Joost de Winter at 2.33e-06, and eight sizes from public Kaggle notebooks (prvsiyan n = 542, 602, 915, 930, 977, 978; avazaku n = 596; alessandrodaldossi n = 755) at 5.1e-10 or below each; that file was scored 22.0673609355 by Kaggle (ref 60030868). The v11 merge (5 sizes, via the Gemini Swarm lane) adds n = 987 from the Hopper v212 union register at 9.32e-06, n = 912 from seddiktrk's Best Packings notebook at 7.34e-07, and n = 542, 977, 978 from Hopper v212 at 1.2e-10 or below each. The v12 merge (4 sizes, via the Gemini Swarm lane) adds n = 912, 915, 987 and 755 from the Hopper union register (2026-12-18 02:54 UTC release) at 2.3e-09 or below each; that file was scored 22.0673508842 by Kaggle (ref 60041414). The v13 merge (5 sizes, via the Gemini Swarm lane) adds n = 932 from the Hopper union register (2026-12-18 04:09 UTC release) at 5.84e-05, n = 871 from prvsiyan (2026-12-18 04:00 UTC release) at 1.09e-05, n = 730 from the Hopper union register at 1.62e-07, n = 589 at 6.51e-08 and n = 786 at 1.7e-11. The earlier rounds' whole-file claims
 were reproduced exactly by local summation before merging. This round's
-file was scored 22.0673508864 by Kaggle (submission ref 60031986);
+file was scored 22.0672813826 by Kaggle (submission ref 60043583);
 the copy in this repository is the scored file itself (SHA-256
-5bf92c9f7ed759019518a40437c7b6cac236edbe0697b2090a6d2dd5f1c4d7c5,
+d727e44323cede2e964dd2fec344adeb59b97d869ee10b8d643785a820b411a4,
 matching the submission record), re-verified end-to-end at
-22.0673508864637 on both paths, 0 of 1,000 sizes rejected. A v12
-micro-delta (4 sizes, -2.2e-9) was scored 22.0673508842 by Kaggle
-(ref 60041414) after this file was frozen and will be folded into
-the next round.
+22.0672813826643 on both paths, 0 of 1,000 sizes rejected.
 Per-size gains are listed in `per_size.csv`.
 
 For 343 of the 1,000 sizes, a *reported* record side (Kaggle per-puzzle
