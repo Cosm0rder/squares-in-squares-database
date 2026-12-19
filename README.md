@@ -20,7 +20,10 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v18) | **22.0652763398** | **Measured by Kaggle** (submission ref 60094825, 2026-12-19; rank 149 of 3,322 in the 2026-12-19 05:11 UTC LB snapshot) |
+| Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
+| Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
+| Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
 | Previous repository file (per-size best merge, incl. v11) | **22.0673508864** | **Measured by Kaggle** (submission ref 60031986, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v9) | **22.0677504710** | **Measured by Kaggle** (submission ref 60015930, rank 142 of 3,257 in the 2026-12-17 15:07 UTC LB snapshot) |
 | Previous repository file (per-size best merge, incl. delta1 + delta9) | **22.0679972242** | **Measured by Kaggle** (submission ref 59997906, rank 196) |
