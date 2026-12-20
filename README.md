@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v28) | **22.0644390569** | **Measured by Kaggle** (submission ref 60167579, 2026-12-20; rank 140 of 3,376 in the 2026-12-20 LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v29) | **22.0642212322** | **Measured by Kaggle** (submission ref 60169327, 2026-12-20; rank 126 of 3,380 in the 2026-12-20 LB snapshot) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -182,3 +182,8 @@ Delta33 merge: v25 file + 33 improved sizes (n=377/380/442/485/530/547/555/577/6
 ## v28 (2026-12-20)
 
 Two delta5 rounds over the v26 file: v27 (ref 60165346, 22.0645440036) adopted n=380/801/962 from cosmorin local optimization lanes and n=924/978 from goodpjw2008's union register latest release (CC BY 4.0); v28 (ref 60167579, 22.0644390569) adopted n=597/861/920 (local polish), n=738 (local wave1 bridge) and n=962 (local flip-top polish). Scored **22.0644390569** by Kaggle (ref 60167579, rank 140 of 3,376); local official-metric both-path rescore 22.0644390569880419025, 0 rejected. Delta bundles: Cosm0rder/squares-in-squares-work releases 2026-12-20-v27-delta5-4294a1b278 and 2026-12-20-v28-delta5-f20c39b97c.
+
+
+## v29 (2026-12-20)
+
+One delta2 round over the v28 file: v29 (ref 60169327, 22.0642212322) adopted n=913 (cosmorin local track24 wave4 bridge blitz, wave1_bridge+p80f6 polish) and n=974 (cosmorin local track21 demand-driven squeezed bridge piece). Scored **22.0642212322** by Kaggle (ref 60169327, rank 126 of 3,380); local official-metric both-path rescore 22.0642212322113894605, 0 rejected. Delta bundle: Cosm0rder/squares-in-squares-work release 2026-12-20-v29-delta2-facdcb26eb.
