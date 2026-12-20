@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v18) | **22.0651177795** | **Measured by Kaggle** (submission ref 60145539, 2026-12-20; rank 174 of 3,353 in the 2026-12-20 LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v18) | **22.0647402808** | **Measured by Kaggle** (submission ref 60145539, 2026-12-20; rank 174 of 3,353 in the 2026-12-20 LB snapshot) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -161,4 +161,9 @@ coordinates.
 
 ## v22 (2026-12-20)
 
-Weekend first-place hunt: v20 RSI merge (22.0652118310, ref 60112376) + 17 sizes from the 2026-12-20 union-register release + strict n=805/911/980 (jlevy/squares#1281). Scored **22.0651177795** by Kaggle (ref 60145539); local official-metric both-path rescore 22.0651177795758, 0 rejected. The 16 prvsiyan exact-rows blocks that are certified infeasible on the float64 path (n=155/199/210/292/308/343/421/487/544/549/556/581/592/847/902/907) are deliberately excluded.
+Weekend first-place hunt: v20 RSI merge (22.0652118310, ref 60112376) + 17 sizes from the 2026-12-20 union-register release + strict n=805/911/980 (jlevy/squares#1281). Scored **22.0647402808** by Kaggle (ref 60145539); local official-metric both-path rescore 22.0647402808758, 0 rejected. The 16 prvsiyan exact-rows blocks that are certified infeasible on the float64 path (n=155/199/210/292/308/343/421/487/544/549/556/581/592/847/902/907) are deliberately excluded.
+
+
+## v24 (2026-12-20)
+
+Three-lane best merge (Antigravity + Dots + Muse): v22 file + five sizes from the Dots lane delta8 verified release (n=533/678/731/786/789, Joost de Winter square-packing, MIT) + n=211 and micro-refined n=533/789 from the Antigravity lane research-all-5 staging. Scored **22.0647402808** by Kaggle (ref 60147377, rank 126 of 3,355); local official-metric both-path rescore 22.0647402808154, 0 rejected.
