@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v25) | **22.0646073852** | **Measured by Kaggle** (submission ref 60154452, 2026-12-20; rank 156 of 3,367 in the 2026-12-20 LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v26) | **22.0645973478** | **Measured by Kaggle** (submission ref 60161203, 2026-12-20; rank 157 of 3,372 in the 2026-12-20 LB snapshot) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -172,3 +172,8 @@ Three-lane best merge (Antigravity + Dots + Muse): v22 file + five sizes from th
 ## v25 (2026-12-20)
 
 Frontier-defense merge: v24 file + 20 sizes from jonathan1506 (JoeGun)'s public packings dataset joegun-squares-packings (n=377/380/442/485/530/547/555/650/683/740/804/843/923/924/929/932/962/978/980/987). Scored **22.0646073852** by Kaggle (ref 60154452, rank 156 of 3,367); local official-metric both-path rescore 22.0646073852307, 0 rejected.
+
+
+## v26 (2026-12-20)
+
+Delta33 merge: v25 file + 33 improved sizes (n=377/380/442/485/530/547/555/577/648/650/678/683/730/731/740/741/786/804/805/842/843/871/911/923/924/925/929/932/962/967/978/980/987) from goodpjw2008's union register dataset, the akibshaikh07 / prvsiyan / alessandrodaldossi / katsudonchan / lucifer19 public kernels, an exact L-border cascade 442->485->530 and the world v23 verified union file. Scored **22.0645973478** by Kaggle (ref 60161203, rank 157 of 3,372); local official-metric both-path rescore 22.0645973478543, 0 rejected. Delta bundle: Cosm0rder/squares-in-squares-work release 2026-12-20-v26-delta33-e817f2ead0.
