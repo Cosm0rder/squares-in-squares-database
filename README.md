@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v18) | **22.0652763398** | **Measured by Kaggle** (submission ref 60094825, 2026-12-19; rank 149 of 3,322 in the 2026-12-19 05:11 UTC LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v18) | **22.0651177795** | **Measured by Kaggle** (submission ref 60145539, 2026-12-20; rank 174 of 3,353 in the 2026-12-20 LB snapshot) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -157,3 +157,8 @@ redistributable under CC BY 4.0 / CC0 / Apache-2.0 / MIT terms as recorded per
 size in `per_size.csv`. Values taken from sources whose coordinates may not be
 redistributed appear **only as numbers with a source reference**, never as
 coordinates.
+
+
+## v22 (2026-12-20)
+
+Weekend first-place hunt: v20 RSI merge (22.0652118310, ref 60112376) + 17 sizes from the 2026-12-20 union-register release + strict n=805/911/980 (jlevy/squares#1281). Scored **22.0651177795** by Kaggle (ref 60145539); local official-metric both-path rescore 22.0651177795758, 0 rejected. The 16 prvsiyan exact-rows blocks that are certified infeasible on the float64 path (n=155/199/210/292/308/343/421/487/544/549/556/581/592/847/902/907) are deliberately excluded.
