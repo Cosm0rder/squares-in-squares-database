@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v29) | **22.0642212322** | **Measured by Kaggle** (submission ref 60169327, 2026-12-20; rank 126 of 3,380 in the 2026-12-20 LB snapshot) |
+| `submission.csv` in this repository (per-size best merge, incl. v32) | **22.0610298766** | **Measured by Kaggle** (submission ref 60191676, 2026-12-21) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -187,3 +187,8 @@ Two delta5 rounds over the v26 file: v27 (ref 60165346, 22.0645440036) adopted n
 ## v29 (2026-12-20)
 
 One delta2 round over the v28 file: v29 (ref 60169327, 22.0642212322) adopted n=913 (cosmorin local track24 wave4 bridge blitz, wave1_bridge+p80f6 polish) and n=974 (cosmorin local track21 demand-driven squeezed bridge piece). Scored **22.0642212322** by Kaggle (ref 60169327, rank 126 of 3,380); local official-metric both-path rescore 22.0642212322113894605, 0 rejected. Delta bundle: Cosm0rder/squares-in-squares-work release 2026-12-20-v29-delta2-facdcb26eb.
+
+
+## v32 (2026-12-21)
+
+Direct v29 -> v32 update (dataset/GitHub sync skipped v30/v31): v32 (ref 60191676, 22.0610298766) adopted 45 improved sizes over the v29 file (n=327, 330, 334, 375, 413, 448, 454, 456, 499, 537, 591, 634, 644, 650, 683, 691, 693, 747, 751, 752, 795, 798, 802, 803, 804, 818, 853, 860, 861, 911, 912, 913, 915, 916, 920, 923, 929, 962, 974, 975, 977, 978, 981, 982, 987), all from cosmorin local optimization lanes (v30-v32 waves). Scored **22.0610298766** by Kaggle (ref 60191676); local official-metric both-path rescore 22.0610298766310301305, 0 rejected. submission.csv SHA-256 b37a76afcad0a763957fa2c0d5bc74cd01a3a9363dfaada70ef71459a6c0f034.
