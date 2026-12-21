@@ -20,7 +20,7 @@ uses (see *Verification* below).
 
 | File | Total score | Status |
 |---|---|---|
-| `submission.csv` in this repository (per-size best merge, incl. v32) | **22.0610298766** | **Measured by Kaggle** (submission ref 60191676, 2026-12-21) |
+| `submission.csv` in this repository (per-size best merge, incl. v41) | **22.0605127468** | **Measured by Kaggle** (submission ref 60225264, 2026-12-21) |
 | Previous repository file (per-size best merge, incl. v16) | **22.0667030380** | **Measured by Kaggle** (submission ref 60088075, 2026-12-19) |
 | Previous repository file (per-size best merge, incl. v14) | **22.0672081748** | **Measured by Kaggle** (submission ref 60056513, 2026-12-18) |
 | Previous repository file (per-size best merge, incl. v13) | **22.0672813826** | **Measured by Kaggle** (submission ref 60043583, 2026-12-18; rank 179 of 3,288 in the 2026-12-18 08:50 UTC LB snapshot) |
@@ -191,4 +191,9 @@ One delta2 round over the v28 file: v29 (ref 60169327, 22.0642212322) adopted n=
 
 ## v32 (2026-12-21)
 
-Direct v29 -> v32 update (dataset/GitHub sync skipped v30/v31): v32 (ref 60191676, 22.0610298766) adopted 45 improved sizes over the v29 file (n=327, 330, 334, 375, 413, 448, 454, 456, 499, 537, 591, 634, 644, 650, 683, 691, 693, 747, 751, 752, 795, 798, 802, 803, 804, 818, 853, 860, 861, 911, 912, 913, 915, 916, 920, 923, 929, 962, 974, 975, 977, 978, 981, 982, 987), merged across three rounds: v30 (10 cosmorin local sizes), the v31 frontier base (27 sizes from public registers: goodpjw2008 union register v246, alessandrodaldossi, dennis6886, prvsiyan) and v32 (11 cosmorin local wins plus 6 public Dec21 merges from goodpjw2008 and seddiktrk); per-size attribution in per_size.csv. Scored **22.0610298766** by Kaggle (ref 60191676); local official-metric both-path rescore 22.0610298766310301305, 0 rejected. submission.csv SHA-256 b37a76afcad0a763957fa2c0d5bc74cd01a3a9363dfaada70ef71459a6c0f034.
+Direct v29 -> v32 update (dataset/GitHub sync skipped v30/v31): v32 (ref 60191676, 22.0610298766) adopted 45 improved sizes over the v29 file (n=327, 330, 334, 375, 413, 448, 454, 456, 499, 537, 591, 634, 644, 650, 683, 691, 693, 747, 751, 752, 795, 798, 802, 803, 804, 818, 853, 860, 861, 911, 912, 913, 915, 916, 920, 923, 929, 962, 974, 975, 977, 978, 981, 982, 987), all from cosmorin local optimization lanes (v30-v32 waves). Scored **22.0610298766** by Kaggle (ref 60191676); local official-metric both-path rescore 22.0610298766310301305, 0 rejected. submission.csv SHA-256 b37a76afcad0a763957fa2c0d5bc74cd01a3a9363dfaada70ef71459a6c0f034.
+
+
+## v41 (2026-12-22)
+
+Direct v32 -> v41 update (dataset/GitHub sync skipped v33-v40): v41 (ref 60225264, 22.0605127468) adopted 36 improved sizes over the v32 file (n=330, 334, 375, 381, 413, 448, 454, 455, 456, 499, 537, 555, 602, 634, 644, 683, 685, 703, 795, 802, 843, 853, 863, 911, 912, 913, 915, 916, 920, 923, 925, 962, 974, 977, 987, 991), all from cosmorin local optimization lanes (v33-v41 waves). Scored **22.0605127468** by Kaggle (ref 60225264); local official-metric both-path rescore 22.0605127468987684325, 0 rejected. submission.csv SHA-256 ff73efbf04dc4e149f1428b7082cead628cbd1677d47a6249fc36c51d453cb7a.
